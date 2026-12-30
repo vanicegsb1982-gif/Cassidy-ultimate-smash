@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ultimate Brawl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div><span class="logo">ULTIMATE <b>BRAWL</b></span><small>FAN PLATFORM FIGHTER</small></div>
+      <div class="top-actions"><span class="pill">2 LUTADORES</span><button id="soundBtn" class="small-btn">Som: ligado</button></div>
+    </header>
+
+    <section id="menu" class="screen menu-screen">
+      <div class="hero-copy">
+        <p class="eyebrow">ESCOLHA SEU DESTINO</p>
+        <h1>ENTRE NA<br><em>ARENA.</em></h1>
+        <p>Uma batalha maluca em plataformas. Jogue contra a CPU ou desafie alguém no mesmo teclado.</p>
+        <button id="startBtn" class="main-btn">JOGAR AGORA <span>▶</span></button>
+      </div>
+      <div class="fighter-preview">
+        <div class="preview-card sakura-card">
+          <div class="preview-label">01 / LUTADORA</div>
+          <div class="sakura-art" aria-hidden="true"><div class="head"></div><div class="hair"></div><div class="body"></div><div class="glove"></div></div>
+          <h2>SAKURA</h2><p>Velocidade • Técnica</p>
+        </div>
+        <div class="preview-card peter-card">
+          <div class="preview-label">02 / LUTADOR</div>
+          <div class="peter-art" aria-hidden="true"><div class="head"></div><div class="hair"></div><div class="body"></div><div class="tie"></div></div>
+          <h2>PETER</h2><p>Força • Caos</p>
+        </div>
+      </div>
+      <div class="menu-footer">PROTÓTIPO JOGÁVEL • FEITO PARA GITHUB PAGES</div>
+    </section>
+
+    <section id="game" class="game-screen hidden">
+      <div class="game-heading">
+        <div><p class="eyebrow">MODO DE JOGO</p><h2>CONFRONTO <span>01</span></h2></div>
+        <div class="game-controls"><label for="mode">OPONENTE</label><select id="mode"><option value="cpu">CPU</option><option value="local">2 jogadores</option></select><button id="backBtn" class="small-btn">MENU</button></div>
+      </div>
+      <div class="hud">
+        <div class="player-hud sakura-hud"><strong>SAKURA</strong><span id="p1damage">0%</span><small>JOGADOR 1</small></div>
+        <div class="match-info"><span id="timer">99</span><small>TEMPO</small></div>
+        <div class="player-hud peter-hud"><strong>PETER</strong><span id="p2damage">0%</span><small id="p2label">CPU</small></div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="arena" width="960" height="540" aria-label="Arena de luta"></canvas>
+        <div id="overlay" class="overlay hidden"><div><p id="resultText">VITÓRIA!</p><button id="rematchBtn" class="main-btn">JOGAR DE NOVO</button><button id="overlayMenuBtn" class="small-btn">MENU</button></div></div>
+      </div>
+      <div class="controls-legend">
+        <div><b>SAKURA — JOGADOR 1</b><span>A / D mover · W pular · F soco · J + 1 Shoryuken · J + 2 Hadouken</span></div>
+        <div><b>PETER — JOGADOR 2</b><span>← / → mover · ↑ pular · K atacar · L especial</span></div>
+      </div>
+      <p class="mobile-note">No celular, use um teclado conectado. O jogo foi otimizado para computador.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
